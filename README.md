@@ -2,6 +2,9 @@
 
 ![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
 
+**أسئلة يجيبها:** أي المحافظات تشهد أحمالًا أعلى؟ وأين تقصر خطوط النقل عن الطلب؟
+**Questions it answers:** Which governorates carry the heaviest load, and where does the grid fall short of demand?
+
 ### تطبيق تحليل من بيانات مفتوحة: ملف HTML واحد يعمل بدون إنترنت — single-file, fully offline
 
 ---
@@ -161,3 +164,19 @@ CODE-GUIDE.md                     code guide
 
 ### Running notes
 Opens in current Chrome, Edge or Firefox; nothing to install and no network request at runtime. All figures use Latin digits in both languages so they paste into Excel cleanly. The CSV button writes UTF-8 with a BOM so Arabic opens correctly in Excel.
+
+## لينكس / Linux
+
+```bash
+bash run.sh
+# ثم افتح http://localhost:8000/app/Egypt-Transmission-Network.html في المتصفح
+```
+
+نفس الخطوات من شِل: السكربت يبدأ سيرفر محلي على المنفذ 8000 (غيّره بـ `PORT=9000 bash run.sh`).
+
+```bash
+bash run.sh
+# then open http://localhost:8000/app/Egypt-Transmission-Network.html in the browser
+```
+
+The same steps from a shell: the script starts a local server on port 8000 (change it with `PORT=9000 bash run.sh`).
