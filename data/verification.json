@@ -1,0 +1,219 @@
+{
+ "checked_at": "2026-12-26T17:46:47Z",
+ "figures": [
+  {
+   "key": "articulations",
+   "independent": 16,
+   "app_rendered": 16.0,
+   "pass": true
+  },
+  {
+   "key": "bridges",
+   "independent": 20,
+   "app_rendered": 20.0,
+   "pass": true
+  },
+  {
+   "key": "centroid_lat",
+   "independent": 29.38475198001467,
+   "app_rendered": 29.385,
+   "pass": true
+  },
+  {
+   "key": "centroid_lon",
+   "independent": 31.36681067123088,
+   "app_rendered": 31.367,
+   "pass": true
+  },
+  {
+   "key": "circuit_km",
+   "independent": 4410.975959569509,
+   "app_rendered": 4411.0,
+   "pass": true
+  },
+  {
+   "key": "components",
+   "independent": 1,
+   "app_rendered": 1.0,
+   "pass": true
+  },
+  {
+   "key": "diameter",
+   "independent": 13,
+   "app_rendered": 13.0,
+   "pass": true
+  },
+  {
+   "key": "double_km",
+   "independent": 789.1442267887884,
+   "app_rendered": 789.1,
+   "pass": true
+  },
+  {
+   "key": "egypt_area",
+   "independent": 1002901.9718217852,
+   "app_rendered": 1002869.0,
+   "pass": true
+  },
+  {
+   "key": "gov_with_node",
+   "independent": 20,
+   "app_rendered": 20.0,
+   "pass": true
+  },
+  {
+   "key": "intl_km",
+   "independent": 766.8134286990189,
+   "app_rendered": 766.8,
+   "pass": true
+  },
+  {
+   "key": "intl_share",
+   "independent": 21.1719783047537,
+   "app_rendered": 21.2,
+   "pass": true
+  },
+  {
+   "key": "km_per_1000km2",
+   "independent": 3.611351691932176,
+   "app_rendered": 3.61,
+   "pass": true
+  },
+  {
+   "key": "kv225_km",
+   "independent": 675.9814928789192,
+   "app_rendered": 676.0,
+   "pass": true
+  },
+  {
+   "key": "kv500_km",
+   "independent": 2945.8502399018007,
+   "app_rendered": 2945.9,
+   "pass": true
+  },
+  {
+   "key": "kv500_share",
+   "independent": 81.33592218653617,
+   "app_rendered": 81.3,
+   "pass": true
+  },
+  {
+   "key": "lines",
+   "independent": 33,
+   "app_rendered": 33.0,
+   "pass": true
+  },
+  {
+   "key": "longest_km",
+   "independent": 624.6313136874454,
+   "app_rendered": 624.6,
+   "pass": true
+  },
+  {
+   "key": "max_degree",
+   "independent": 5,
+   "app_rendered": 5.0,
+   "pass": true
+  },
+  {
+   "key": "mean_km",
+   "independent": 109.75247675093088,
+   "app_rendered": 109.8,
+   "pass": true
+  },
+  {
+   "key": "median_km",
+   "independent": 75.80911293536721,
+   "app_rendered": 75.8,
+   "pass": true
+  },
+  {
+   "key": "nodes_points",
+   "independent": 27,
+   "app_rendered": 27.0,
+   "pass": true
+  },
+  {
+   "key": "nodes_unique",
+   "independent": 30,
+   "app_rendered": 30.0,
+   "pass": true
+  },
+  {
+   "key": "shortest_km",
+   "independent": 3.682200107484819,
+   "app_rendered": 3.7,
+   "pass": true
+  },
+  {
+   "key": "total_km",
+   "independent": 3621.8317327807194,
+   "app_rendered": 3621.8,
+   "pass": true
+  }
+ ],
+ "geometries": [
+  {
+   "node": "Cairo",
+   "raw": [
+    30.044430015213965,
+    31.235718727111816
+   ],
+   "app_rendered": [
+    30.0444,
+    31.2357
+   ],
+   "pass": true
+  },
+  {
+   "node": "Obour",
+   "raw": [
+    30.193508456832618,
+    31.447420120239258
+   ],
+   "app_rendered": [
+    30.1935,
+    31.4474
+   ],
+   "pass": true
+  },
+  {
+   "node": "Aswan Dam",
+   "raw": [
+    23.970567922968534,
+    32.8755784034729
+   ],
+   "app_rendered": [
+    23.9706,
+    32.8756
+   ],
+   "pass": true
+  },
+  {
+   "node": "Sallum",
+   "raw": [
+    31.552820655675447,
+    25.159474611282345
+   ],
+   "app_rendered": [
+    31.5528,
+    25.1595
+   ],
+   "pass": true
+  },
+  {
+   "node": "Nag Hammadi",
+   "raw": [
+    26.047491149847314,
+    32.24182605743408
+   ],
+   "app_rendered": [
+    26.0475,
+    32.2418
+   ],
+   "pass": true
+  }
+ ],
+ "passed": 30,
+ "total": 30
+}
