@@ -1,4 +1,7 @@
 # شبكة نقل الكهرباء المصرية — Egypt electricity transmission network (ESMAP)
+
+![لقطة من البرنامج / Screenshot](shots/overview-ar.png)
+
 ### تطبيق تحليل من بيانات مفتوحة: ملف HTML واحد يعمل بدون إنترنت — single-file, fully offline
 
 ---
